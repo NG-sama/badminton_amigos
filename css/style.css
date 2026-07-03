@@ -317,3 +317,108 @@ textarea#json-output {
   font-weight: 600;
   text-decoration: none;
 }
+
+/* ── RTG: Player checkbox toggles ───────────────────────── */
+.check-grid {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.check-btn input[type="checkbox"] {
+  display: none;
+}
+
+.check-btn label {
+  display: block;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  text-align: center;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--text);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.check-btn input[type="checkbox"]:checked + label {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* ── RTG: Round cards ────────────────────────────────────── */
+.round-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.round-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.round-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.sit-out {
+  font-size: 0.8rem;
+  color: var(--subtext);
+  font-style: italic;
+}
+
+/* ── RTG: Match entry within a round card ───────────────── */
+.match-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.match-entry + .match-entry {
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.match-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.score-input {
+  width: 120px;
+  max-width: 100%;
+}
+
+/* ── RTG: Bottom action row ─────────────────────────────── */
+.rtg-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+/* ── RTG: Validation error highlight ───────────────────── */
+.input-error {
+  outline: 2px solid var(--red) !important;
+  outline-offset: 0;
+}

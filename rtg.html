@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badminton — RTG Matchday</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>🏸 RTG Matchday</h1>
+  <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+    <a href="index.html" class="nav-link">← Leaderboard</a>
+    <a href="matchday.html" class="nav-link">Log Matchday</a>
+  </div>
+</header>
+
+<div class="section" id="setup-section">
+  <p class="section-title">Setup</p>
+  <div class="form-card">
+
+    <div class="field-group">
+      <label for="rtg-date">Date</label>
+      <input type="date" id="rtg-date">
+    </div>
+
+    <div class="field-group">
+      <span class="field-label">Courts</span>
+      <div class="radio-group">
+        <div class="radio-btn">
+          <input type="radio" name="courts" id="courts-1" value="1" checked>
+          <label for="courts-1">1 Court</label>
+        </div>
+        <div class="radio-btn">
+          <input type="radio" name="courts" id="courts-2" value="2">
+          <label for="courts-2">2 Courts</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="field-group">
+      <span class="field-label">Players Attending</span>
+      <div class="check-grid" id="player-checks"></div>
+    </div>
+
+    <div class="field-group">
+      <label for="rtg-rounds">Rounds</label>
+      <input type="number" id="rtg-rounds" min="1" placeholder="auto"
+             style="width:120px;max-width:100%">
+    </div>
+
+    <button id="generate-btn" class="btn btn-primary">Generate Schedule</button>
+  </div>
+</div>
+
+<div class="section" id="schedule-section" hidden>
+  <p class="section-title">Schedule</p>
+  <div id="rounds-list"></div>
+  <div class="rtg-actions">
+    <button id="regenerate-btn" class="btn btn-secondary">↺ Regenerate</button>
+    <button id="gen-json-btn" class="btn btn-primary" style="flex:1">Generate JSON</button>
+  </div>
+</div>
+
+<div class="section" id="json-section" hidden>
+  <p class="section-title">Copy &amp; paste into matches.json</p>
+  <p style="font-size:0.8rem;color:var(--subtext);margin-bottom:0.5rem">
+    Append these entries to the array in <code>data/matches.json</code>, then commit &amp; push.
+  </p>
+  <textarea id="json-output" readonly></textarea>
+  <div class="json-actions">
+    <button id="copy-btn" class="btn btn-copy">Copy</button>
+  </div>
+</div>
+
+<script src="js/rtg.js"></script>
+</body>
+</html>

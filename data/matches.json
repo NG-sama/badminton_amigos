@@ -20,5 +20,216 @@
   { "date": "2026-06-20", "round": "R10", "court": "C1", "team1": ["Venky", "Nikhil"],      "team2": ["Suyash", "Srirup"],    "score": "21-13", "result": "team1" },
   { "date": "2026-06-20", "round": "R10", "court": "C2", "team1": ["Ram", "Ammu"],          "team2": ["Sid", "Srikanth"],     "score": "21-16", "result": "team1" },
   { "date": "2026-06-20", "round": "R11", "court": "C1", "team1": ["Suyash", "Nikhil"],     "team2": ["Ram", "Srikanth"],     "score": "21-12", "result": "team1" },
-  { "date": "2026-06-20", "round": "R11", "court": "C2", "team1": ["Sid", "Srirup"],        "team2": ["Ammu", "Venky"],       "score": "22-20", "result": "team1" }
+  { "date": "2026-06-20", "round": "R11", "court": "C2", "team1": ["Sid", "Srirup"],        "team2": ["Ammu", "Venky"],       "score": "22-20", "result": "team1" },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Sid",
+      "Ammu"
+    ],
+    "team2": [
+      "Venky",
+      "Vicky"
+    ],
+    "score": "25-23",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Ram",
+      "Sid"
+    ],
+    "team2": [
+      "Ammu",
+      "Nikhil"
+    ],
+    "score": "21-11",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Venky",
+      "Sid"
+    ],
+    "team2": [
+      "Ram",
+      "Nikhil"
+    ],
+    "score": "21-10",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Ram",
+      "Ammu"
+    ],
+    "team2": [
+      "Sid",
+      "Vicky"
+    ],
+    "score": "16-14",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Nikhil",
+      "Venky"
+    ],
+    "team2": [
+      "Ammu",
+      "Vicky"
+    ],
+    "score": "15-13",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Sid",
+      "Nikhil"
+    ],
+    "team2": [
+      "Ram",
+      "Venky"
+    ],
+    "score": "15-9",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Venky",
+      "Ammu"
+    ],
+    "team2": [
+      "Vicky",
+      "Nikhil"
+    ],
+    "score": "15-9",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Sid",
+      "Venky"
+    ],
+    "team2": [
+      "Ammu",
+      "Vicky"
+    ],
+    "score": "15-7",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Nikhil",
+      "Venky"
+    ],
+    "team2": [
+      "Vicky",
+      "Ram"
+    ],
+    "score": "15-12",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Sid",
+      "Ammu"
+    ],
+    "team2": [
+      "Ram",
+      "Venky"
+    ],
+    "score": "15-8",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Sid",
+      "Ammu"
+    ],
+    "team2": [
+      "Nikhil",
+      "Vicky"
+    ],
+    "score": "15-7",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Sid",
+      "Ram"
+    ],
+    "team2": [
+      "Vicky",
+      "Venky"
+    ],
+    "score": "15-7",
+    "result": "team1"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Ammu",
+      "Nikhil"
+    ],
+    "team2": [
+      "Ram",
+      "Vicky"
+    ],
+    "score": "16-18",
+    "result": "team2"
+  },
+  {
+    "date": "2026-07-03",
+    "round": "R1",
+    "court": "C1",
+    "team1": [
+      "Nikhil",
+      "Venky"
+    ],
+    "team2": [
+      "Vicky",
+      "Sid"
+    ],
+    "score": "18-20",
+    "result": "team2"
+  }
+]
 ]

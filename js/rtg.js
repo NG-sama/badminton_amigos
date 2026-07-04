@@ -1,5 +1,3 @@
-const PLAYERS = ["Suyash", "Sid", "Ram", "Nikhil", "Ammu", "Srirup", "Venky", "Srikanth", "Vicky"];
-
 let currentSchedule = null;
 let currentSetup    = null;
 
@@ -116,9 +114,9 @@ function generateSchedule(players, courts, numRounds) {
 
 // ── Setup ──────────────────────────────────────────────────────────────────────
 
-function buildPlayerCheckboxes() {
+function buildPlayerCheckboxes(players) {
   const container = document.getElementById('player-checks');
-  container.innerHTML = PLAYERS.map(p => `
+  container.innerHTML = players.map(p => `
     <div class="check-btn">
       <input type="checkbox" id="chk-${p}" value="${p}">
       <label for="chk-${p}">${p}</label>
@@ -294,10 +292,27 @@ function copyJson() {
 
 // ── Init ───────────────────────────────────────────────────────────────────────
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('rtg-date').value = new Date().toISOString().split('T')[0];
-  buildPlayerCheckboxes();
+
+  const generateBtn = document.getElementById('generate-btn');
+  generateBtn.disabled = true;
+  generateBtn.textContent = 'Loading players…';
+
+  let players;
+  try {
+    players = await fetch('data/players.json').then(r => r.json());
+  } catch {
+    document.getElementById('player-checks').innerHTML =
+      '<p class="empty-msg">Could not load players.json — open via a server, not file://</p>';
+    generateBtn.textContent = 'Generate Schedule';
+    return;
+  }
+
+  buildPlayerCheckboxes(players);
   updateRoundsPlaceholder();
+  generateBtn.disabled = false;
+  generateBtn.textContent = 'Generate Schedule';
 
   document.querySelectorAll('input[name="courts"]')
     .forEach(r => r.addEventListener('change', updateRoundsPlaceholder));

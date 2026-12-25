@@ -1,0 +1,9 @@
+# Local agent and editor working files
+.claude/
+.entire/
+.lavish/
+scratch/
+tmp/
+.env*
+!.env.example
+.ipynb_checkpoints/
